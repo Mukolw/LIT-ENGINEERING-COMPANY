@@ -3,7 +3,7 @@
 	"private": true,
 	"version": "1.0.0",
 	"type": "module",
-	"homepage": "https://github.com/Mukolw/LIT-ENGINEERING-COMPANY.git",
+	"homepage": "https://mukolw.github.io/LIT-ENGINEERING-COMPANY/",
 	"scripts": {
 		"dev": "vite",
 		"build": "vite build",
