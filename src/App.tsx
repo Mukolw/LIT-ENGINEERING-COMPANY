@@ -24,6 +24,7 @@ import Header from "./components/Header";
 import ProjectGrid from "./components/ProjectGrid";
 import QuoteForm from "./components/QuoteForm";
 import { services } from "./data/projects";
+import { asset } from "./lib/assets";
 
 const PHONE_DISPLAY = "0115 926 218"; // Replace
 const PHONE_LINK = "0115 926 218"; // Replace: digits only, country code included
@@ -55,7 +56,7 @@ function App() {
 								playsInline
 								poster="https://images.unsplash.com/photo-1541888946425-d81bb19240f5?auto=format&fit=crop&w=2000&q=90"
 							>
-								<source src="/videos/hero-loop.mp4" type="video/mp4" />
+								<source src={asset("videos/hero-loop.mp4")} type="video/mp4" />
 							</video>
 						)}
 						<img
@@ -181,7 +182,7 @@ function App() {
 							loading="lazy"
 						/> */}
 						<img
-							src="/images/gold_plant/site1.jpg"
+							src={asset("images/gold_plant/site1.jpg")}
 							alt="Construction team working on site"
 							loading="lazy"
 						/>
@@ -255,13 +256,8 @@ function App() {
 
 				<section className="industrial-feature">
 					<div className="industrial-image">
-						{/* <img
-							src="https://images.unsplash.com/photo-1581092921461-eab62e97a780?auto=format&fit=crop&w=1600&q=85"
-							alt="Industrial processing and engineering facility"
-							loading="lazy"
-						/> */}
 						<img
-							src="/images/construction/contruction1.jpg"
+							src={asset("images/construction/construction1.jpg")} // verify spelling on disk
 							alt="Gold leaching plant construction project"
 							loading="lazy"
 						/>

@@ -1,5 +1,7 @@
 import type { Category, Project, Service } from "../types/project";
 
+import { asset } from "../lib/assets";
+
 export const categories: ("All" | Category)[] = [
 	"All",
 	"Finishing",
@@ -40,17 +42,10 @@ export const projects: Project[] = [
 		year: "2025",
 		summary:
 			"Site preparation, earthworks, drainage installation and access improvements for a developing property.",
-		// thumbnail:
-		// 	"https://images.unsplash.com/photo-1517089596392-fb9a9033e05b?auto=format&fit=crop&w=1100&q=85",
-		// gallery: [
-		// 	"https://images.unsplash.com/photo-1517089596392-fb9a9033e05b?auto=format&fit=crop&w=1600&q=85",
-		// 	"https://images.unsplash.com/photo-1504307651254-35680f356dfd?auto=format&fit=crop&w=1600&q=85",
-		// ],
-		thumbnail: "/images/construction/construction4.jpg",
-
+		thumbnail: asset("images/construction/construction4.jpg"),
 		gallery: [
-			"/images/construction/construction4.jpg",
-			"/images/civil_works/steel1.jpg",
+			asset("images/construction/construction4.jpg"),
+			asset("images/civil_works/steel1.jpg"),
 		],
 		scope: [
 			"Earthworks and grading",
@@ -68,11 +63,10 @@ export const projects: Project[] = [
 		year: "2025",
 		summary:
 			"Building works from foundations and structural frame through roofing and external envelope.",
-		thumbnail: "/images/construction/construction2.jpg",
-
+		thumbnail: asset("images/construction/construction2.jpg"),
 		gallery: [
-			"/images/construction/construction2.jpg",
-			"/images/construction/construction3.jpg",
+			asset("images/construction/construction2.jpg"),
+			asset("images/construction/construction3.jpg"),
 		],
 		scope: [
 			"Setting out and excavation",
@@ -90,14 +84,12 @@ export const projects: Project[] = [
 		year: "2025",
 		summary:
 			"Civil and construction support for a mineral processing facility, including foundations, bunds and service areas.",
-		// thumbnail: "https://images.unsplash.com/photo-1516937941344-00b4e0337589?auto=format&fit=crop&w=1100&q=85",
-		// gallery: [
-		//   "https://images.unsplash.com/photo-1516937941344-00b4e0337589?auto=format&fit=crop&w=1600&q=85",
-		//   "https://images.unsplash.com/photo-1581092921461-eab62e97a780?auto=format&fit=crop&w=1600&q=85"
-		// ],
-		thumbnail: "/images/gold_plant/plant1.jpg",
-
-		gallery: ["/images/gold_plant/plant1.jpg", "/images/gold-plant/plant2.jpg"],
+		thumbnail: asset("images/gold_plant/plant1.jpg"),
+		// Verify whether your folder is gold_plant or gold-plant on disk
+		gallery: [
+			asset("images/gold_plant/plant1.jpg"),
+			asset("images/gold_plant/plant2.jpg"),
+		],
 		scope: [
 			"Equipment and tank foundations",
 			"Concrete containment bunds",
